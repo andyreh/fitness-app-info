@@ -1,0 +1,45 @@
+/* Minimal, self-contained styles. No external fonts or scripts (no tracking). */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #1b1d22;
+  --muted: #5b606b;
+  --link: #2457c5;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0d12;
+    --fg: #e8eaef;
+    --muted: #a0a6b2;
+    --link: #8fb0ff;
+  }
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font:
+    17px/1.6 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+}
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+h1 {
+  line-height: 1.2;
+}
+h2 {
+  margin-top: 2rem;
+  font-size: 1.15rem;
+}
+a {
+  color: var(--link);
+}
+.meta {
+  color: var(--muted);
+}
